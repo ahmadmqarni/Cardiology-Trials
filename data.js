@@ -191,6 +191,26 @@ const cardiologyData = [
             ],
             whyLandmark: "Reinforced that stable CAD is not automatically a 'stent-first' disease; symptoms and anatomy should guide invasive management.",
             pubLink: "https://www.nejm.org/doi/full/10.1056/NEJMoa1915922"
+          },
+          {
+            id: "oat",
+            name: "OAT",
+            fullName: "Occluded Artery Trial",
+            year: 2006,
+            n: "2,166",
+            question: "In stable patients 3–28 days after STEMI with a totally occluded infarct-related artery, does routine PCI reduce death, reinfarction, or class IV heart failure compared with optimal medical therapy alone?",
+            result: "Routine PCI of a totally occluded infarct-related artery did not reduce the primary composite endpoint of death, reinfarction, or class IV heart failure. PCI may have increased the rate of reinfarction.",
+            takeaways: [
+              "No reduction in death, reinfarction, or class IV heart failure with late PCI.",
+              "Trend toward higher nonfatal reinfarction in the PCI group.",
+              "Enrolled only hemodynamically stable patients — not applicable to cardiogenic shock or early reperfusion.",
+              "Patients were 3–28 days post-STEMI, beyond the window for myocardial salvage.",
+              "CTO of the infarct artery in a stable patient does not need to be opened routinely.",
+              "Optimal medical therapy alone was the appropriate strategy for this population.",
+              "Does not address PCI for a patent infarct artery, non-infarct territory CTOs, or angina-driven CTO revascularization."
+            ],
+            whyLandmark: "OAT directly challenged the intuitive concept that opening a blocked artery is always beneficial. It established that routine late PCI of a totally occluded infarct-related artery in stable post-MI patients confers no clinical benefit and may cause harm. The trial changed guidelines to recommend against this practice and remains the cornerstone evidence cited whenever CTO-PCI of an infarct artery is debated in the subacute or chronic post-MI setting.",
+            pubLink: "https://www.nejm.org/doi/full/10.1056/NEJMoa066139"
           }
         ]
       },
