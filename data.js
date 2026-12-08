@@ -209,7 +209,7 @@ const cardiologyData = [
               "Optimal medical therapy alone was the appropriate strategy for this population.",
               "Does not address PCI for a patent infarct artery, non-infarct territory CTOs, or angina-driven CTO revascularization."
             ],
-            whyLandmark: "OAT directly challenged the intuitive concept that opening a blocked artery is always beneficial. It established that routine late PCI of a totally occluded infarct-related artery in stable post-MI patients confers no clinical benefit and may cause harm. The trial changed guidelines to recommend against this practice and remains the cornerstone evidence cited whenever CTO-PCI of an infarct artery is debated in the subacute or chronic post-MI setting.",
+            whyLandmark: "Killed the routine 'open it anyway' strategy. ESC and ACC/AHA guidelines cite OAT when recommending against routine PCI of a CTO in a stable, asymptomatic post-MI patient. The debate now lives on in elective CTO-PCI for symptoms — a different question entirely.",
             pubLink: "https://www.nejm.org/doi/full/10.1056/NEJMoa066139"
           }
         ]
