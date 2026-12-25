@@ -592,6 +592,26 @@ const cardiologyData = [
             ],
             whyLandmark: "Established hydralazine/isosorbide dinitrate as evidence-based add-on therapy in Black patients with symptomatic HFrEF despite standard therapy, providing mortality and hospitalization evidence for a nitric oxide–based strategy.",
             pubLink: "https://www.nejm.org/doi/full/10.1056/NEJMoa042934"
+          },
+          {
+            id: "ironman",
+            name: "IRONMAN",
+            fullName: "Effectiveness of Intravenous Iron Treatment versus Standard Care in Patients with Heart Failure and Iron Deficiency",
+            year: 2022,
+            n: "1,137",
+            question: "In patients with HFrEF (LVEF ≤45%) and iron deficiency, does IV ferric derisomaltose reduce recurrent HF hospitalization and cardiovascular death compared with standard care?",
+            result: "IV ferric derisomaltose did not significantly reduce the primary composite of recurrent HF hospitalization and CV death (rate ratio 0.82, p = 0.070), but showed a favorable trend. A COVID-19–adjusted sensitivity analysis was nominally significant.",
+            takeaways: [
+              "Primary endpoint missed statistical significance but pointed toward benefit.",
+              "Fewer HF hospitalizations; no clear effect on CV death alone.",
+              "Improved hemoglobin, ferritin, TSAT, and quality of life (KCCQ).",
+              "Open-label design with standard care as comparator — no placebo.",
+              "Follow-up overlapped the COVID-19 pandemic, which diluted HF event rates.",
+              "Iron deficiency defined as ferritin <100 ng/mL or TSAT <20%.",
+              "Meta-analyses combining IRONMAN with AFFIRM-AHF, CONFIRM-HF, and others support benefit on HF hospitalization."
+            ],
+            whyLandmark: "Strengthened the evidence base for IV iron in HFrEF with iron deficiency, supporting its use to reduce HF hospitalization and improve symptoms and quality of life. Together with AFFIRM-AHF, it cemented iron deficiency screening and IV repletion as part of guideline-directed HF care.",
+            pubLink: "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(22)02083-9/fulltext"
           }
         ]
       },
