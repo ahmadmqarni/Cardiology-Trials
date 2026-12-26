@@ -994,6 +994,56 @@ const cardiologyData = [
             ],
             whyLandmark: "Helped define modern 'dual therapy' strategies after PCI/ACS in AF.",
             pubLink: "https://www.nejm.org/doi/full/10.1056/NEJMoa1817083"
+          },
+          {
+            id: "realign",
+            name: "RE-ALIGN",
+            fullName: "Randomized, Phase II Study to Evaluate the Safety and Pharmacokinetics of Oral Dabigatran Etexilate in Patients after Heart Valve Replacement",
+            year: 2013,
+            n: "252",
+            verdict: "Harm",
+            question: "In patients with a mechanical heart valve, is dabigatran a suitable alternative to warfarin?",
+            design: "Phase 2 dose validation, open-label, randomized 2:1; aortic or mitral replacement within 7 days or at least 3 months earlier; stopped early.",
+            result: "Dabigatran caused more thromboembolic and bleeding complications than warfarin.",
+            numbers: [
+              "Primary endpoint was the dabigatran trough level (pharmacokinetic, not clinical).",
+              "Ischemic or unspecified stroke (as-treated): 9 patients (5%) vs 0.",
+              "Major bleeding (as-treated): 7 patients (4%) vs 2 (2%)."
+            ],
+            takeaways: [
+              "Harm occurred despite kidney-based dosing and a trough target of at least 50 ng/mL.",
+              "All major bleeding was pericardial.",
+              "32% of dabigatran patients needed a dose change or discontinuation.",
+              "Small phase 2 study, not powered for clinical outcomes."
+            ],
+            whyLandmark: "Ended the use of dabigatran as a warfarin substitute in patients with mechanical valves.",
+            examPearl: "Dabigatran is contraindicated with a mechanical valve.",
+            pubLink: "https://doi.org/10.1056/NEJMoa1300615"
+          },
+          {
+            id: "proactxa",
+            name: "PROACT Xa",
+            fullName: "A Trial to Determine if Participants with an On-X Aortic Valve can be Maintained Safely on Apixaban",
+            year: 2023,
+            n: "863",
+            verdict: "Harm",
+            question: "In patients with an On-X mechanical aortic valve, is apixaban noninferior to warfarin for preventing valve thrombosis or thromboembolism?",
+            design: "Randomized, open-label; valve implanted at least 3 months earlier; apixaban 5 mg twice daily vs warfarin (INR 2.0–3.0); stopped early.",
+            result: "Apixaban failed noninferiority and allowed more valve thrombosis or thromboembolism than warfarin.",
+            numbers: [
+              "Primary endpoint: 4.2 vs 1.3 per 100 patient-years.",
+              "Rate difference 2.9 (95% CI 0.8–5.0), about 1 extra event per 34 patient-years (calculated).",
+              "Major bleeding: 3.6 vs 4.5 per 100 patient-years."
+            ],
+            takeaways: [
+              "20 events in 16 patients on apixaban vs 6 events in 6 patients on warfarin.",
+              "Numerically lower major bleeding with apixaban did not offset the thrombotic excess.",
+              "Applies to On-X aortic valves; 94% of participants also took aspirin.",
+              "Early stopping limits precision, and other apixaban doses were not tested."
+            ],
+            whyLandmark: "Showed that even a lower-thrombogenicity mechanical aortic valve still needs a vitamin K antagonist.",
+            examPearl: "A factor Xa inhibitor is not an alternative, even for an On-X aortic valve.",
+            pubLink: "https://doi.org/10.1056/EVIDoa2300067"
           }
         ]
       },

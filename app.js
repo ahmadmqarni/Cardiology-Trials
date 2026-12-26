@@ -37,6 +37,12 @@ function escape(str) {
   return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
 
+function verdictTag(trial) {
+  return trial.verdict
+    ? `<span class="verdict verdict-${trial.verdict.toLowerCase()}">${escape(trial.verdict)}</span>`
+    : '';
+}
+
 // ── Breadcrumb ─────────────────────────────────────────────────
 function renderBreadcrumb() {
   let html = `<span class="crumb" data-nav="home">Home</span>`;
@@ -149,6 +155,7 @@ function renderSubsection(sectionId, subId) {
         <div class="trial-card-header">
           <span class="trial-name">${escape(trial.name)}</span>
           <div class="trial-badge">
+            ${verdictTag(trial)}
             <span class="trial-year">${trial.year}</span>
           </div>
         </div>
@@ -179,7 +186,7 @@ function renderSearch(query) {
     sec.subsections.forEach(sub => {
       sub.trials.forEach(trial => {
         const takeawayText = (trial.takeaways || []).join(' ');
-        const searchable = [trial.name, trial.fullName, trial.question, trial.result, takeawayText, trial.whyLandmark, String(trial.year)].join(' ').toLowerCase();
+        const searchable = [trial.name, trial.fullName, trial.question, trial.result, takeawayText, trial.design, (trial.numbers || []).join(' '), trial.whyLandmark, String(trial.year)].join(' ').toLowerCase();
         if (searchable.includes(q)) {
           results.push({ sec, sub, trial });
         }
@@ -256,15 +263,22 @@ function openModal(sectionId, subId, trialId) {
     ${trial.fullName ? `<div class="modal-full-name">${escape(trial.fullName)}</div>` : ''}
     <div class="modal-meta">
       <span class="modal-year-badge">${trial.year}</span>
+      ${verdictTag(trial)}
       <span class="modal-n-badge">N = ${escape(trial.n)}</span>
       <span class="modal-path">${escape(sec.title)} › ${escape(sub.title)}</span>
     </div>
     <hr class="modal-divider">
     <div class="modal-section-label">Trial Question</div>
     <div class="modal-question">${escape(trial.question)}</div>
+    ${trial.design ? `<hr class="modal-divider">
+    <div class="modal-section-label">Design</div>
+    <div class="modal-result">${escape(trial.design)}</div>` : ''}
     <hr class="modal-divider">
     <div class="modal-section-label">Concise Result</div>
     <div class="modal-result">${escape(trial.result)}</div>
+    ${trial.numbers ? `<hr class="modal-divider">
+    <div class="modal-section-label">Numbers</div>
+    <ul class="modal-takeaways">${trial.numbers.map(t => `<li>${escape(t)}</li>`).join('')}</ul>` : ''}
     ${takeawaysHtml}
     ${whyLandmarkHtml}
     ${examPearlHtml}
@@ -359,7 +373,7 @@ function renderQuizCard() {
 
   const backFace = `
     <div class="qz-label">Trial</div>
-    <div class="qz-trial-name">${escape(trial.name)} <span class="qz-year">${trial.year}</span></div>
+    <div class="qz-trial-name">${escape(trial.name)} <span class="qz-year">${trial.year}</span> ${verdictTag(trial)}</div>
     ${trial.fullName ? `<div class="qz-full-name">${escape(trial.fullName)}</div>` : ''}
     <div class="qz-n">N = <strong>${escape(trial.n)}</strong></div>
     <div class="qz-divider"></div>
@@ -368,6 +382,8 @@ function renderQuizCard() {
     <div class="qz-divider"></div>
     <div class="qz-label qz-result-label">Result</div>
     <div class="qz-result">${escape(trial.result)}</div>
+    ${trial.design ? `<div class="qz-result">${escape(trial.design)}</div>` : ''}
+    ${trial.numbers ? `<ul class="modal-takeaways qz-takeaways">${trial.numbers.map(t => `<li>${escape(t)}</li>`).join('')}</ul>` : ''}
     ${takeawaysHtml}
     ${whyHtml}
     <div class="qz-judge">
