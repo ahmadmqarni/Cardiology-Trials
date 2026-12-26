@@ -1017,7 +1017,6 @@ const cardiologyData = [
               "Small phase 2 study, not powered for clinical outcomes."
             ],
             whyLandmark: "Ended the use of dabigatran as a warfarin substitute in patients with mechanical valves.",
-            examPearl: "Dabigatran is contraindicated with a mechanical valve.",
             pubLink: "https://doi.org/10.1056/NEJMoa1300615"
           },
           {
@@ -1042,7 +1041,6 @@ const cardiologyData = [
               "Early stopping limits precision, and other apixaban doses were not tested."
             ],
             whyLandmark: "Showed that even a lower-thrombogenicity mechanical aortic valve still needs a vitamin K antagonist.",
-            examPearl: "A factor Xa inhibitor is not an alternative, even for an On-X aortic valve.",
             pubLink: "https://doi.org/10.1056/EVIDoa2300067"
           }
         ]
