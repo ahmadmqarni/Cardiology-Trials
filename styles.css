@@ -448,17 +448,6 @@ body.light #site-header {
   color: #ffd080;
 }
 
-.verdict {
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  border: 1px solid;
-  border-radius: 4px;
-  padding: 2px 7px;
-}
-.verdict-harm { color: #e74c3c; border-color: rgba(231,76,60,0.5); background: rgba(231,76,60,0.12); }
-
 .trial-n {
   font-size: 0.78rem;
   color: var(--white-dim);
