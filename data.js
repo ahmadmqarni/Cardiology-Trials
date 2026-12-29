@@ -1310,6 +1310,23 @@ const cardiologyData = [
             ],
             whyLandmark: "LEADER was one of the pivotal cardiovascular outcome trials proving that a GLP-1 receptor agonist can reduce cardiovascular events in type 2 diabetes. It helped shift diabetes care from glucose-centered treatment toward cardiovascular risk reduction and supported strong guideline recommendations for GLP-1 receptor agonists in patients with type 2 diabetes and established or high risk of ASCVD.",
             pubLink: "https://www.nejm.org/doi/full/10.1056/NEJMoa1603827"
+          },
+          {
+            id: "select",
+            name: "SELECT",
+            fullName: "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes",
+            year: 2023,
+            n: "17,604",
+            question: "Does semaglutide reduce MACE in patients with CVD and overweight or obesity but no diabetes?",
+            result: "Weekly semaglutide 2.4 mg reduced CV death, nonfatal MI, or nonfatal stroke versus placebo.",
+            takeaways: [
+              "MACE 6.5% vs 8.0% (HR 0.80, 95% CI 0.72-0.90) over about 40 months.",
+              "In the HFpEF subgroup, MACE was also lower (HR 0.69, 95% CI 0.51-0.91).",
+              "More stopped the drug for adverse events (16.6% vs 8.2%).",
+              "Applies to age ≥45, BMI ≥27 and established CVD, not primary prevention."
+            ],
+            whyLandmark: "Showed that a GLP-1 receptor agonist lowers CV events in obesity even without diabetes.",
+            pubLink: "https://doi.org/10.1056/NEJMoa2307563"
           }
         ]
       },
