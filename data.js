@@ -652,6 +652,23 @@ const cardiologyData = [
             ],
             whyLandmark: "First clearly positive major outcomes trial of a drug in HFpEF/HFmrEF, establishing SGLT2 inhibitors as core therapy across EF ranges.",
             pubLink: "https://www.nejm.org/doi/full/10.1056/NEJMoa2107038"
+          },
+          {
+            id: "summit",
+            name: "SUMMIT",
+            fullName: "Tirzepatide for Heart Failure with Preserved Ejection Fraction and Obesity",
+            year: 2024,
+            n: "731",
+            question: "Does tirzepatide improve HF outcomes and health status in patients with HFpEF and obesity?",
+            result: "Tirzepatide reduced CV death or worsening HF and improved KCCQ-CSS versus placebo.",
+            takeaways: [
+              "Primary composite 9.9% vs 15.3% (HR 0.62, 95% CI 0.41-0.95), driven by fewer worsening HF events (HR 0.54).",
+              "CV death was not reduced: 8 vs 5 patients (HR 1.58, 95% CI 0.52-4.83).",
+              "More stopped the drug for adverse events, mainly GI (6.3% vs 1.4%).",
+              "Applies to EF ≥50% and BMI ≥30; few events limit precision."
+            ],
+            whyLandmark: "Showed that treating obesity with an incretin drug can reduce worsening HF events in HFpEF.",
+            pubLink: "https://doi.org/10.1056/NEJMoa2410027"
           }
         ]
       },
