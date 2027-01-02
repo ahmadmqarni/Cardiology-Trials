@@ -858,6 +858,23 @@ const cardiologyData = [
             examPearl: "One of the few device-programming trials showing a mortality benefit from changing ICD settings rather than changing the device itself."
           },
           {
+            id: "painfree2",
+            name: "PainFREE Rx II",
+            fullName: "Pacing Fast Ventricular Tachycardia Reduces Shock Therapies",
+            year: 2004,
+            n: "634",
+            question: "In ICD patients with fast VT (188–250 bpm), is empirical ATP as safe and useful as shock for initial therapy?",
+            result: "ATP terminated most fast VT episodes, with safety similar to shock and better quality of life.",
+            takeaways: [
+              "ATP terminated 229 of 284 fast VT episodes (81%; 72% adjusted).",
+              "Acceleration, episode duration, syncope and sudden death were similar.",
+              "Tested one burst: 8 pulses at 88% of the VT cycle length.",
+              "Only 98 patients had fast VT; follow-up was about 11 months."
+            ],
+            whyLandmark: "Supported painless ATP before shock as initial ICD therapy for fast VT.",
+            pubLink: "https://doi.org/10.1161/01.CIR.0000145610.64014.E4"
+          },
+          {
             id: "dinamit",
             name: "DINAMIT",
             fullName: "Defibrillator in Acute Myocardial Infarction Trial",
